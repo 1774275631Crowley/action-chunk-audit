@@ -1,0 +1,22 @@
+{
+  "batch512_control32.zip": {
+    "bytes": 178847946,
+    "sha256": "ee1741a0e205b7234b90ced142447a182cae0c2dcf409ef1c78a0090478f51a1"
+  },
+  "insertion-traces.zip": {
+    "bytes": 14825945,
+    "sha256": "fd99a529b7b7bfd91be4608a48ff7b71a9f32153f9689b7bd4b039a7c669704b"
+  },
+  "noise0_blend.zip": {
+    "bytes": 173896792,
+    "sha256": "c47d20c7783df665fbda0a710ca2a8e67a0a71844ca2b2e9a233ba0665db3acd"
+  },
+  "noise0_raw.zip": {
+    "bytes": 167842332,
+    "sha256": "a6b53e67cba485c91849903f5ca39b807949575e3d8d3f99e08bc3ce4afa7fcb"
+  },
+  "noise1_raw.zip": {
+    "bytes": 171600781,
+    "sha256": "7d0c9b25b919cc77ff948f2b141ba5c75897a5649c478b823347fd78bd42aeb6"
+  }
+}

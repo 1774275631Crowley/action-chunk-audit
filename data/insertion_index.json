@@ -1,0 +1,379 @@
+[
+  {
+    "name": "v7/attempt1",
+    "frames": 421,
+    "seed": 1002,
+    "shape_family": "arc",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": false,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": -0.10917333255348644,
+    "control_hz": null,
+    "physics_hz": null,
+    "max_joint_gap_m": 8.144983262578947e-05,
+    "grasp_lift_m": 0.09999226033687592,
+    "diameter_m": 0.004761642318966232,
+    "bore_diameter_m": 0.006567042433896839,
+    "entry_m": [
+      0.5164872863437738,
+      -0.27878475981750567,
+      0.15680699649170005
+    ],
+    "axis_into_fixture": [
+      0.9993584864341292,
+      -0.035813622995812894,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt10",
+    "frames": 1328,
+    "seed": 1004,
+    "shape_family": "s_curve",
+    "success": true,
+    "grasp_verified": true,
+    "aligned_before_entry": true,
+    "inserted_while_grasped": true,
+    "released_and_retained": true,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": 0.024047332890428694,
+    "control_hz": 30,
+    "physics_hz": 480,
+    "max_joint_gap_m": 3.3160298054274865e-05,
+    "grasp_lift_m": 0.09953279793262482,
+    "diameter_m": 0.00400176090548143,
+    "bore_diameter_m": 0.006651734895142224,
+    "entry_m": [
+      0.5134009832635235,
+      -0.2567435453974275,
+      0.14548499149885613
+    ],
+    "axis_into_fixture": [
+      0.993741551676198,
+      0.1117037531696318,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt2",
+    "frames": 458,
+    "seed": 1002,
+    "shape_family": "arc",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": false,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": -0.059894524000895344,
+    "control_hz": null,
+    "physics_hz": null,
+    "max_joint_gap_m": 0.00025324056856019795,
+    "grasp_lift_m": 0.09999226033687592,
+    "diameter_m": 0.004761642318966232,
+    "bore_diameter_m": 0.006567042433896839,
+    "entry_m": [
+      0.5164872863437738,
+      -0.27878475981750567,
+      0.15680699649170005
+    ],
+    "axis_into_fixture": [
+      0.9993584864341292,
+      -0.035813622995812894,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt3",
+    "frames": 790,
+    "seed": 1002,
+    "shape_family": "arc",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": false,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": -0.00783438698386616,
+    "control_hz": null,
+    "physics_hz": null,
+    "max_joint_gap_m": 0.00025630588296251074,
+    "grasp_lift_m": 0.09999123960733414,
+    "diameter_m": 0.004761642318966232,
+    "bore_diameter_m": 0.006567042433896839,
+    "entry_m": [
+      0.5164872863437738,
+      -0.27878475981750567,
+      0.15680699649170005
+    ],
+    "axis_into_fixture": [
+      0.9993584864341292,
+      -0.035813622995812894,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt4",
+    "frames": 348,
+    "seed": 1002,
+    "shape_family": "arc",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": false,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": -0.15726268413693162,
+    "control_hz": null,
+    "physics_hz": null,
+    "max_joint_gap_m": 2.9667322160889253e-05,
+    "grasp_lift_m": 0.09998691827058792,
+    "diameter_m": 0.004761642318966232,
+    "bore_diameter_m": 0.006567042433896839,
+    "entry_m": [
+      0.5164872863437738,
+      -0.27878475981750567,
+      0.15680699649170005
+    ],
+    "axis_into_fixture": [
+      0.9993584864341292,
+      -0.035813622995812894,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt5",
+    "frames": 978,
+    "seed": 1002,
+    "shape_family": "arc",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": true,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": 0.01726846303534727,
+    "control_hz": null,
+    "physics_hz": null,
+    "max_joint_gap_m": 0.0002653922936598529,
+    "grasp_lift_m": 0.09998691827058792,
+    "diameter_m": 0.004761642318966232,
+    "bore_diameter_m": 0.006567042433896839,
+    "entry_m": [
+      0.5164872863437738,
+      -0.27878475981750567,
+      0.15680699649170005
+    ],
+    "axis_into_fixture": [
+      0.9993584864341292,
+      -0.035813622995812894,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt6",
+    "frames": 1078,
+    "seed": 1002,
+    "shape_family": "arc",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": true,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": 0.017626889045163643,
+    "control_hz": 30,
+    "physics_hz": 960,
+    "max_joint_gap_m": 0.00030790438528575616,
+    "grasp_lift_m": 0.09997916221618652,
+    "diameter_m": 0.004761642318966232,
+    "bore_diameter_m": 0.006567042433896839,
+    "entry_m": [
+      0.5164872863437738,
+      -0.27878475981750567,
+      0.15680699649170005
+    ],
+    "axis_into_fixture": [
+      0.9993584864341292,
+      -0.035813622995812894,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt7",
+    "frames": 1008,
+    "seed": 1003,
+    "shape_family": "u_curve",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": true,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": 0.01962828275423633,
+    "control_hz": 30,
+    "physics_hz": 480,
+    "max_joint_gap_m": 0.0002594417884065588,
+    "grasp_lift_m": 0.09962992370128632,
+    "diameter_m": 0.0043755147365372666,
+    "bore_diameter_m": 0.006788923017470684,
+    "entry_m": [
+      0.5241482262357487,
+      -0.25489034934444177,
+      0.15941154225024148
+    ],
+    "axis_into_fixture": [
+      0.9986352908218072,
+      0.05222600813047359,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt8",
+    "frames": 1128,
+    "seed": 1004,
+    "shape_family": "s_curve",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": false,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": -0.013085864518724307,
+    "control_hz": 30,
+    "physics_hz": 480,
+    "max_joint_gap_m": 3.642641527223927e-05,
+    "grasp_lift_m": 0.09953279793262482,
+    "diameter_m": 0.00400176090548143,
+    "bore_diameter_m": 0.006651734895142224,
+    "entry_m": [
+      0.5134009832635235,
+      -0.2567435453974275,
+      0.14548499149885613
+    ],
+    "axis_into_fixture": [
+      0.993741551676198,
+      0.1117037531696318,
+      0.0
+    ]
+  },
+  {
+    "name": "v7/attempt9",
+    "frames": 1295,
+    "seed": 1004,
+    "shape_family": "s_curve",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": true,
+    "inserted_while_grasped": true,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": 0.02042651330644633,
+    "control_hz": 30,
+    "physics_hz": 480,
+    "max_joint_gap_m": 3.3160298054274865e-05,
+    "grasp_lift_m": 0.09953279793262482,
+    "diameter_m": 0.00400176090548143,
+    "bore_diameter_m": 0.006651734895142224,
+    "entry_m": [
+      0.5134009832635235,
+      -0.2567435453974275,
+      0.14548499149885613
+    ],
+    "axis_into_fixture": [
+      0.993741551676198,
+      0.1117037531696318,
+      0.0
+    ]
+  },
+  {
+    "name": "v8/adaptive_seed1003",
+    "frames": 1439,
+    "seed": 1003,
+    "shape_family": "u_curve",
+    "success": true,
+    "grasp_verified": true,
+    "aligned_before_entry": true,
+    "inserted_while_grasped": true,
+    "released_and_retained": true,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": 0.02314841867991407,
+    "control_hz": 30,
+    "physics_hz": 480,
+    "max_joint_gap_m": 0.00014775531631097905,
+    "grasp_lift_m": 0.09996924549341202,
+    "diameter_m": 0.0043755147365372666,
+    "bore_diameter_m": 0.006809584207468611,
+    "entry_m": [
+      0.5370033956854525,
+      -0.23623852314374594,
+      0.1541340828093342
+    ],
+    "axis_into_fixture": [
+      0.9890516201764477,
+      -0.14756995841411563,
+      0.0
+    ]
+  },
+  {
+    "name": "v8/batch1_seed1003",
+    "frames": 1395,
+    "seed": 1003,
+    "shape_family": "u_curve",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": true,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": 0.02314841867991407,
+    "control_hz": 30,
+    "physics_hz": 480,
+    "max_joint_gap_m": 0.00025425873667431805,
+    "grasp_lift_m": 0.09996924549341202,
+    "diameter_m": 0.0043755147365372666,
+    "bore_diameter_m": 0.006809584207468611,
+    "entry_m": [
+      0.5370033956854525,
+      -0.23623852314374594,
+      0.1541340828093342
+    ],
+    "axis_into_fixture": [
+      0.9890516201764477,
+      -0.14756995841411563,
+      0.0
+    ]
+  },
+  {
+    "name": "v8/batch1_seed1006",
+    "frames": 1412,
+    "seed": 1006,
+    "shape_family": "open_loop",
+    "success": false,
+    "grasp_verified": true,
+    "aligned_before_entry": true,
+    "inserted_while_grasped": false,
+    "released_and_retained": false,
+    "required_depth_m": 0.02,
+    "max_tip_depth_m": 0.02366927582882303,
+    "control_hz": 30,
+    "physics_hz": 480,
+    "max_joint_gap_m": 0.0002376179374318945,
+    "grasp_lift_m": 0.10000121593475342,
+    "diameter_m": 0.004673842867145649,
+    "bore_diameter_m": 0.008399665729133393,
+    "entry_m": [
+      0.5249481503690869,
+      -0.25102468158327546,
+      0.14977891258422046
+    ],
+    "axis_into_fixture": [
+      0.9935202989744261,
+      -0.11365480863459698,
+      0.0
+    ]
+  }
+]
